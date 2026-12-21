@@ -126,6 +126,14 @@
   @media(max-width:600px){.gal-grid{grid-template-columns:1fr 1fr}}
   .gal-grid img{width:100%;height:100%;aspect-ratio:4/3;object-fit:cover;border-radius:12px}
   .gal-note{margin-top:12px;font-size:.83rem;color:var(--muted)}
+  .mapframe{width:100%;height:100%;min-height:400px;border:0;border-radius:16px;display:block}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:#000;color:#fff}
+  .menunav .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch;mask-image:linear-gradient(to right,#000 93%,transparent)}
+  .menunav .wrap::-webkit-scrollbar{display:none}
+  .menunav a{flex:0 0 auto;transition:background .18s ease,color .18s ease,border-color .18s ease;box-shadow:0 1px 2px rgba(33,29,24,.06)}
+  .menunav a.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+  .menunav a.active:hover{background:var(--ink);border-color:var(--ink)}
 </style>
 </head>
 <body>
@@ -142,7 +150,7 @@
     <nav>
       <a href="#menu" data-en="Menu" data-es="Menú">Menu</a>
       <a href="#catering">Catering</a>
-      <a href="#visit" data-en="Visit" data-es="Visítanos">Visit</a>
+      <a href="#locations" data-en="Locations" data-es="Ubicación">Locations</a>
       <button class="langbtn" id="langBtn" type="button">Español</button>
       <a class="callbtn" href="tel:+16026122666"><span data-en="Call" data-es="Llamar">Call</span> (602) 612-2666</a>
     </nav>
@@ -176,7 +184,7 @@
   </div>
 </div>
 
-<div class="menunav"><div class="wrap"><a href="#breakfast" data-en="Breakfast Sandwiches" data-es="Sándwiches de Desayuno">Breakfast Sandwiches</a><a href="#bowls-burritos" data-en="Breakfast Bowl or Burrito" data-es="Bowl o Burrito de Desayuno">Breakfast Bowl or Burrito</a><a href="#salads" data-en="Salads" data-es="Ensaladas">Salads</a><a href="#bowls" data-en="Bowls" data-es="Bowls">Bowls</a><a href="#sandwiches" data-en="Lunch Sandwiches" data-es="Sándwiches de Almuerzo">Lunch Sandwiches</a><a href="#mexican" data-en="Mexican" data-es="Mexicano">Mexican</a><a href="#paninis" data-en="Paninis" data-es="Paninis">Paninis</a><a href="#wraps" data-en="Wraps" data-es="Wraps">Wraps</a><a href="#reviews" data-en="Reviews" data-es="Reseñas">Reviews</a><a href="#catering" data-en="Catering" data-es="Catering">Catering</a></div></div>
+<div class="menunav"><div class="wrap"><a href="#breakfast" data-en="Breakfast Sandwiches" data-es="Sándwiches de Desayuno">Breakfast Sandwiches</a><a href="#bowls-burritos" data-en="Breakfast Bowl or Burrito" data-es="Bowl o Burrito de Desayuno">Breakfast Bowl or Burrito</a><a href="#salads" data-en="Salads" data-es="Ensaladas">Salads</a><a href="#bowls" data-en="Bowls" data-es="Bowls">Bowls</a><a href="#sandwiches" data-en="Lunch Sandwiches" data-es="Sándwiches de Almuerzo">Lunch Sandwiches</a><a href="#mexican" data-en="Mexican" data-es="Mexicano">Mexican</a><a href="#paninis" data-en="Paninis" data-es="Paninis">Paninis</a><a href="#wraps" data-en="Wraps" data-es="Wraps">Wraps</a><a href="#reviews" data-en="Reviews" data-es="Reseñas">Reviews</a><a href="#catering" data-en="Catering" data-es="Catering">Catering</a><a href="#locations" data-en="Locations" data-es="Ubicación">Locations</a></div></div>
 
 <section id="menu">
   <div class="wrap">
@@ -348,17 +356,16 @@
   </div>
 </section>
 
-<section class="visit" id="visit">
+<section class="visit" id="locations">
   <div class="wrap cols">
     <div>
-      <div class="kicker" style="color:var(--orange-d)" data-en="Visit" data-es="Visítanos">Visit</div>
+      <div class="kicker" style="color:var(--orange-d)" data-en="Locations" data-es="Ubicación">Locations</div>
       <h2 style="font-size:clamp(1.7rem,3.6vw,2.3rem);font-weight:900;line-height:1.12;margin:8px 0 14px" data-en="Find Us at the Lake" data-es="Encuéntranos">Find Us at the Lake</h2>
       <p style="color:var(--muted)">11225 N 28th Dr, Suite A110<br>Phoenix, AZ 85029<br>Metro Commerce Center</p>
       <p style="margin:20px 0 4px"><a class="bigphone" href="tel:+16026122666">(602) 612-2666</a></p>
       <p style="color:var(--muted)"><a href="mailto:lakesidecafe24@gmail.com">lakesidecafe24@gmail.com</a></p>
-    </div>
-    <div>
-      <h3 style="font-size:1.15rem;font-weight:800;margin-bottom:8px" data-en="Hours" data-es="Horario">Hours</h3>
+      <p style="margin-top:16px"><a class="btn btn-dark" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=Lakeside+Cafe,+11225+N+28th+Dr+Suite+A110,+Phoenix,+AZ+85029" data-en="Get Directions" data-es="Cómo Llegar">Get Directions</a></p>
+      <h3 style="font-size:1.15rem;font-weight:800;margin:26px 0 8px" data-en="Hours" data-es="Horario">Hours</h3>
       <table class="hours">
         <tr><td data-en="Monday – Thursday" data-es="Lunes – Jueves">Monday – Thursday</td><td>8:00 AM – 4:00 PM</td></tr>
         <tr><td data-en="Friday" data-es="Viernes">Friday</td><td>8:00 AM – 2:00 PM</td></tr>
@@ -366,6 +373,9 @@
         <tr><td data-en="Breakfast" data-es="Desayuno">Breakfast</td><td data-en="Served until 11:00 AM" data-es="Servido hasta las 11:00 AM">Served until 11:00 AM</td></tr>
       </table>
       <p style="color:var(--muted);font-size:.92rem;margin-top:14px" data-en="Open for pickup orders — call ahead and it'll be waiting." data-es="Aceptamos pedidos para recoger — llama con anticipación y estará listo.">Open for pickup orders — call ahead and it'll be waiting.</p>
+    </div>
+    <div>
+      <iframe class="mapframe" title="Map — Lakeside Café, 11225 N 28th Dr, Suite A110, Phoenix, AZ" src="https://www.google.com/maps?q=Lakeside+Cafe,+11225+N+28th+Dr+Suite+A110,+Phoenix,+AZ+85029&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
     </div>
   </div>
 </section>
@@ -446,6 +456,22 @@ document.getElementById('catForm').addEventListener('submit', function(e){
   note.scrollIntoView({behavior:'smooth', block:'center'});
 });
 setLang('en');
+// Scrollspy: highlight the chip for the section in view and keep it visible in the bar
+const spyLinks = [...document.querySelectorAll('.menunav a')];
+const spyMap = {};
+spyLinks.forEach(a => { const h = a.getAttribute('href'); if (h && h.startsWith('#')) spyMap[h.slice(1)] = a; });
+const spyWrap = document.querySelector('.menunav .wrap');
+const spyObs = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    const link = spyMap[e.target.id];
+    if (!link) return;
+    spyLinks.forEach(a => a.classList.remove('active'));
+    link.classList.add('active');
+    if (spyWrap) spyWrap.scrollTo({ left: link.offsetLeft - spyWrap.clientWidth / 2 + link.clientWidth / 2, behavior: 'smooth' });
+  });
+}, { rootMargin: '-40% 0px -55% 0px' });
+document.querySelectorAll('.msec[id], section[id]').forEach(s => { if (spyMap[s.id]) spyObs.observe(s); });
 </script>
 </body>
 </html>
