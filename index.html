@@ -145,7 +145,7 @@
   .menunav a.active{background:var(--ink);color:#fff;border-color:var(--ink)}
   .menunav a.active:hover{background:var(--ink);border-color:var(--ink)}
   /* polish: desktop category bar wraps so every chip stays visible; mobile keeps one scrollable row */
-  @media(min-width:901px){.menunav .wrap{flex-wrap:wrap;justify-content:center;mask-image:none}}
+  @media(min-width:1200px){.menunav .wrap{max-width:1360px;justify-content:space-between;mask-image:none}.menunav a{padding:6px 12px}}
   .menunav a:focus-visible,.langbtn:focus-visible,.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--orange-d);outline-offset:2px}
   .rev-tr{margin-top:-6px;font-style:italic}
 </style>
